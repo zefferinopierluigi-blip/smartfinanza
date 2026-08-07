@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fai Fruttare i Tuoi Risparmi | Bonus e Interessi sulla Liquidità 2026</title>
+<meta name="description" content="Scopri come guadagnare interessi mensili sulla tua liquidità con Trade Republic e sfrutta i migliori bonus di benvenuto di conti e carte in Italia.">
+<style>
+  :root {
+    --blu-scuro: #0a1f3d;
+    --blu-scuro2: #0f2a4d;
+    --bianco: #ffffff;
+    --grigio-chiaro: #f4f6f9;
+    --grigio-testo: #5a6472;
+    --verde: #16a34a;
+    --verde-scuro: #0f7a37;
+    --oro: #d4af37;
+    --oro-chiaro: #f0d98c;
+    --ombra: 0 10px 30px rgba(10, 31, 61, 0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--blu-scuro);
+    background: var(--bianco);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  a { text-decoration: none; }
+
+  /* ===== HEADER ===== */
+  header.top-bar {
+    background: var(--blu-scuro);
+    padding: 16px 0;
+  }
+  .top-bar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo {
+    color: var(--bianco);
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+  }
+  .logo span { color: var(--oro); }
+  .top-bar nav a {
+    color: #cdd7e6;
+    font-size: 0.9rem;
+    margin-left: 24px;
+    transition: color 0.2s;
+  }
+  .top-bar nav a:hover { color: var(--oro-chiaro); }
+
+  /* ===== HERO SECTION ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--blu-scuro) 0%, var(--blu-scuro2) 60%, #123a63 100%);
+    color: var(--bianco);
+    padding: 80px 0 90px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    right: -120px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(212,175,55,0.18) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    bottom: -150px;
+    left: -100px;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(22,163,74,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(212, 175, 55, 0.15);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: var(--oro-chiaro);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 24px;
+    letter-spacing: 0.3px;
+  }
+  .hero h1 {
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 22px;
+    letter-spacing: -0.5px;
+  }
+  .hero h1 .highlight {
+    color: var(--oro-chiaro);
+    background: linear-gradient(90deg, var(--oro-chiaro), var(--oro));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero p.subtitle {
+    font-size: 1.15rem;
+    color: #d3dcea;
+    margin-bottom: 34px;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .benefits-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  .benefit-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 10px 18px;
+    border-radius: 40px;
+    font-size: 0.92rem;
+    color: #e6ecf5;
+  }
+  .benefit-pill .icon {
+    color: var(--verde);
+    font-weight: 900;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--verde), var(--verde-scuro));
+    color: var(--bianco);
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 22px 52px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(22,163,74,0.4);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: none;
+    cursor: pointer;
+  }
+  .cta-button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 20px 45px rgba(22,163,74,0.55);
+  }
+  .cta-button.gold {
+    background: linear-gradient(90deg, var(--oro), #b8901f);
+    box-shadow: 0 15px 35px rgba(212,175,55,0.35);
+  }
+  .cta-button.gold:hover {
+    box-shadow: 0 20px 45px rgba(212,175,55,0.5);
+  }
+
+  .hero-disclaimer {
+    margin-top: 18px;
+    font-size: 0.8rem;
+    color: #9fb0c8;
+  }
+
+  /* ===== SECTION GENERIC ===== */
+  section { padding: 80px 0; }
+  .section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 56px;
+  }
+  .section-header .tag {
+    display: inline-block;
+    color: var(--verde-scuro);
+    background: #e8f7ee;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 30px;
+    margin-bottom: 16px;
+  }
+  .section-header h2 {
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 14px;
+    color: var(--blu-scuro);
+  }
+  .section-header p {
+    color: var(--grigio-testo);
+    font-size: 1.05rem;
+  }
+
+  /* ===== GRID BANCHE ===== */
+  .bank-grid {
+    background: var(--grigio-chiaro);
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .bank-card {
+    background: var(--bianco);
+    border-radius: 18px;
+    padding: 32px 28px;
+    box-shadow: var(--ombra);
+    border: 1px solid #eef1f5;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .bank-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(10,31,61,0.16);
+  }
+  .bank-logo-slot {
+    width: 64px;
+    height: 64px;
+    background: var(--grigio-chiaro);
+    border: 2px dashed #cdd5e0;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: #9aa5b3;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .bank-card h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--blu-scuro);
+    margin-bottom: 16px;
+  }
+  .bank-card ul {
+    list-style: none;
+    margin-bottom: 22px;
+    flex-grow: 1;
+  }
+  .bank-card ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: var(--grigio-testo);
+  }
+  .bank-card ul li .check {
+    color: var(--verde);
+    font-weight: 900;
+    flex-shrink: 0;
+  }
+  .friend-code {
+    background: linear-gradient(90deg, #fff9e8, #fdf3d8);
+    border: 1.5px dashed var(--oro);
+    border-radius: 10px;
+    padding: 12px 14px;
+    text-align: center;
+    font-weight: 700;
+    color: #8a6d10;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+  }
+  .btn-secondary {
+    display: block;
+    text-align: center;
+    background: var(--blu-scuro);
+    color: var(--bianco);
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: background 0.2s ease;
+  }
+  .btn-secondary:hover { background: #123a63; }
+
+  /* ===== SPONSOR SECTION ===== */
+  .sponsor-section {
+    background: linear-gradient(135deg, var(--blu-scuro), #123a63);
+    color: var(--bianco);
+  }
+  .sponsor-box {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  .sponsor-text .tag {
+    color: var(--oro-chiaro);
+    background: rgba(212,175,55,0.15);
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 30px;
+    margin-bottom: 16px;
+  }
+  .sponsor-text h2 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  .sponsor-text p {
+    color: #cdd7e6;
+    font-size: 1rem;
+    margin-bottom: 14px;
+  }
+  .sponsor-perks {
+    list-style: none;
+    margin-top: 20px;
+  }
+  .sponsor-perks li {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #dbe4f0;
+    font-size: 0.95rem;
+  }
+  .sponsor-perks li .icon { color: var(--oro-chiaro); }
+
+  .contact-form {
+    background: var(--bianco);
+    border-radius: 14px;
+    padding: 28px;
+  }
+  .contact-form label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--blu-scuro);
+    margin-bottom: 6px;
+    margin-top: 16px;
+  }
+  .contact-form label:first-child { margin-top: 0; }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #dfe4ea;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: var(--blu-scuro);
+    resize: vertical;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--verde);
+  }
+  .contact-form button {
+    margin-top: 22px;
+    width: 100%;
+    background: linear-gradient(90deg, var(--verde), var(--verde-scuro));
+    color: var(--bianco);
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  .contact-form button:hover { transform: translateY(-2px); }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #071730;
+    color: #8a97ab;
+    text-align: center;
+    padding: 32px 0;
+    font-size: 0.85rem;
+  }
+  footer .disclaimer {
+    max-width: 700px;
+    margin: 0 auto 12px;
+    color: #6c7a8e;
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    .grid-3 { grid-template-columns: 1fr; }
+    .sponsor-box { grid-template-columns: 1fr; padding: 32px 24px; }
+  }
+  @media (max-width: 600px) {
+    .top-bar nav { display: none; }
+    .hero { padding: 56px 0 64px; }
+    .cta-button { width: 100%; padding: 20px; font-size: 1.1rem; }
+    section { padding: 56px 0; }
+    .sponsor-box { padding: 24px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top-bar">
+  <div class="container">
+    <div class="logo">Finanza<span>Smart</span></div>
+    <nav>
+      <a href="#bonus">Bonus</a>
+      <a href="#sponsor">Collaborazioni</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO: TRADE REPUBLIC ================= -->
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="hero-badge">★ Partner Ufficiale Consigliato</span>
+    <h1>Fai fruttare la tua liquidità con <span class="highlight">Trade Republic</span></h1>
+    <p class="subtitle">
+      Trasforma il tuo conto corrente in una fonte di guadagno passivo.
+      Zero pensieri, massima flessibilità, interessi reali ogni mese.
+    </p>
+
+    <div class="benefits-row">
+      <div class="benefit-pill"><span class="icon">✓</span> Interessi pagati mensilmente</div>
+      <div class="benefit-pill"><span class="icon">✓</span> Nessuna scadenza o vincolo</div>
+      <div class="benefit-pill"><span class="icon">✓</span> Prelievi sempre liberi</div>
+    </div>
+
+    <a href="https://IL-TUO-LINK-TRADE-REPUBLIC-QUI" class="cta-button" target="_blank" rel="noopener">
+      Apri il Conto e Riscatta il Bonus →
+    </a>
+
+    <p class="hero-disclaimer">Investimenti e liquidità comportano rischi. Leggi sempre il KID prima di sottoscrivere.</p>
+  </div>
+</section>
+
+<!-- ================= GRIGLIA BANCHE/CARTE BONUS ================= -->
+<section class="bank-grid" id="bonus">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag">Offerte Selezionate</span>
+      <h2>Conti e Carte con Bonus Esclusivo</h2>
+      <p>Le migliori promozioni attive del momento, selezionate per massimizzare il tuo risparmio.</p>
+    </div>
+
+    <div class="grid-3">
+
+      <!-- Banca Partner 1 -->
+      <div class="bank-card">
+        <div class="bank-logo-slot">LOGO<br>BANCA 1</div>
+        <h3>Conto Gratis + 10€ Bonus</h3>
+        <ul>
+          <li><span class="check">✓</span> Apertura conto 100% gratuita e online</li>
+          <li><span class="check">✓</span> Carta di debito incluida senza costi annui</li>
+          <li><span class="check">✓</span> 10€ di bonus dopo il primo accredito</li>
+        </ul>
+        <div class="friend-code">Codice Amico: <strong>[INSERISCI_CODICE]</strong></div>
+        <a href="https://LINK-AFFILIATO-QUI" class="btn-secondary" target="_blank" rel="noopener">Attiva Promozione</a>
+      </div>
+
+      <!-- Banca Partner 2 -->
+      <div class="bank-card">
+        <div class="bank-logo-slot">LOGO<br>BANCA 2</div>
+        <h3>Conto Gratis + 10€ Bonus</h3>
+        <ul>
+          <li><span class="check">✓</span> Nessun costo di gestione mensile</li>
+          <li><span class="check">✓</span> Cashback sugli acquisti quotidiani</li>
+          <li><span class="check">✓</span> Bonus benvenuto tramite codice amico</li>
+        </ul>
+        <div class="friend-code">Codice Amico: <strong>[INSERISCI_CODICE]</strong></div>
+        <a href="https://LINK-AFFILIATO-QUI" class="btn-secondary" target="_blank" rel="noopener">Attiva Promozione</a>
+      </div>
+
+      <!-- Banca Partner 3 -->
+      <div class="bank-card">
+        <div class="bank-logo-slot">LOGO<br>BANCA 3</div>
+        <h3>Conto Gratis + 10€ Bonus</h3>
+        <ul>
+          <li><span class="check">✓</span> Gestione 100% da app, in pochi minuti</li>
+          <li><span class="check">✓</span> Interessi su conto deposito integrato</li>
+          <li><span class="check">✓</span> Bonus extra per nuovi iscritti</li>
+        </ul>
+        <div class="friend-code">Codice Amico: <strong>[INSERISCI_CODICE]</strong></div>
+        <a href="https://LINK-AFFILIATO-QUI" class="btn-secondary" target="_blank" rel="noopener">Attiva Promozione</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPONSOR / COLLABORAZIONI ================= -->
+<section class="sponsor-section" id="sponsor">
+  <div class="container">
+    <div class="sponsor-box">
+      <div class="sponsor-text">
+        <span class="tag">Per i Brand</span>
+        <h2>Collabora con Noi</h2>
+        <p>
+          FinanzaSmart è aperto a collaborazioni con banche, app fintech, broker e aziende
+          del settore finanziario che vogliono raggiungere un pubblico italiano attento
+          e motivato a migliorare la propria situazione economica.
+        </p>
+        <ul class="sponsor-perks">
+          <li><span class="icon">★</span> Visibilità dedicata in home page</li>
+          <li><span class="icon">★</span> Recensioni e contenuti su misura</li>
+          <li><span class="icon">★</span> Pubblico qualificato e in target</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" name="collaborazioni" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="collaborazioni">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Il tuo nome" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="nome@azienda.com" required>
+
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="4" placeholder="Descrivi la tua proposta di collaborazione..." required></textarea>
+
+        <button type="submit">Invia Candidatura</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="disclaimer">
+      FinanzaSmart è un sito indipendente che segnala offerte promozionali di terze parti tramite link di affiliazione.
+      Questo sito può ricevere una commissione per le sottoscrizioni effettuate tramite i link presenti.
+      Le informazioni non costituiscono consulenza finanziaria. Verifica sempre termini, condizioni e rischi
+      direttamente sul sito ufficiale di ciascun prodotto prima di procedere.
+    </p>
+    <p>© 2026 FinanzaSmart. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+</body>
+</html>
